@@ -1,0 +1,77 @@
+D:\Projects\Agentic AI Hack\backend\test_complete_flow.py:96: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "created_at": datetime.utcnow(),
+================================================================================
+COMPLETE END-TO-END FLOW TEST
+================================================================================
+[OK] Connected to MongoDB: discoveryos
+
+[STEP 1] Simulating user extraction of audio/video transcript
+--------------------------------------------------------------------------------
+[INFO] Simulating extraction of 3 insights from transcript
+[INFO] Transcript preview: 
+    Customer: I've been really frustrated with your onboarding flow. 
+    The s...
+[OK] Mock insights prepared:
+  1. Confusing onboarding process with unclear steps (negative)
+  2. Excellent responsive support team (positive)
+  3. Overall satisfaction with product quality (positive)
+
+[STEP 2] Storing insights in MongoDB
+--------------------------------------------------------------------------------
+[OK] Inserted 3 insights into MongoDB
+
+[STEP 3] Verifying stats calculation
+--------------------------------------------------------------------------------
+[OK] Total insights in database: 298
+[OK] Sentiment breakdown:
+  positive: 7
+  negative: 286
+  neutral: 5
+[OK] Sentiment distribution is correct
+
+[STEP 4] Testing sentiment filter (simulating Insights Library filter)
+--------------------------------------------------------------------------------
+[OK] Found 5 insights with positive sentiment
+[OK] Sample positive insight:
+  Theme: Support Quality
+  Quote: Your support team was absolutely amazing
+  Sentiment: positive
+[OK] Found 5 insights with negative sentiment
+[OK] Sample negative insight:
+  Theme: Data Export
+  Quote: blocking our business
+  Severity: 5
+  Sentiment: negative
+
+[STEP 5] Testing delete functionality
+--------------------------------------------------------------------------------
+[OK] Successfully deleted 1 insight
+[OK] Total after delete: 297
+
+[STEP 6] Final Verification - API Response Format
+--------------------------------------------------------------------------------
+[OK] Retrieved 3 insights for format check
+[OK] Sample API response structure:
+  _id: ObjectId = 6a5c684d4fd50910b2b1a5e2
+  pain_point: str = Slow report exporting is blocking business operati
+  theme: str = Data Export
+  sentiment: str = negative
+  severity: int = 5
+  created_at: datetime = 2026-07-19 06:01:49.800000
+
+[OK] All required fields present in API response
+[OK] Disconnected from MongoDB
+
+================================================================================
+[PASS] COMPLETE FLOW TEST SUCCESSFUL
+================================================================================
+
+Summary:
+[OK] Insights extracted and stored with sentiment
+[OK] Stats calculation working
+[OK] Sentiment filtering working
+[OK] Delete functionality working
+[OK] API response format correct
+[OK] All database operations successful
+
+[INFO] Ready for end-to-end browser testing!

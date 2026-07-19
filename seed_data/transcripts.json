@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "source_type": "transcript",
+      "segment": "enterprise",
+      "content": "Customer Interview - Enterprise VP Product\n\nVP: Our biggest challenge is onboarding enterprise customers. They're enterprise because they're complex - multiple departments, compliance requirements, different user roles. Our current onboarding is a one-size-fits-all linear flow that confuses enterprise admins.\n\nInterviewer: What happens?\n\nVP: They get stuck connecting their first data source. We've had 8 support tickets this month alone. One customer took 2 weeks to go live when it should be 2 days. At their ARR level, that's costing us.\n\nInterviewer: How critical?\n\nVP: 5/5. This is directly blocking 3 enterprise deals in progress.",
+      "fake_date_offset_days": 0
+    },
+    {
+      "source_type": "transcript",
+      "segment": "enterprise",
+      "content": "Customer Interview - Enterprise CTO\n\nCTO: The search functionality in your tool is too basic. Our analysts need to find specific customer quotes and feedback patterns across thousands of entries. Your keyword search doesn't support date ranges, tags, or sentiment filtering.\n\nInterviewer: How often do they search?\n\nCTO: Multiple times daily. They're wasting 30+ minutes per analyst per day just filtering manually. With a team of 5 analysts, that's 2.5 days per week.\n\nInterviewer: Impact?\n\nCTO: 5/5 severity. This directly impacts our ability to generate insights fast.",
+      "fake_date_offset_days": 2
+    },
+    {
+      "source_type": "ticket",
+      "segment": "enterprise",
+      "content": "Support Ticket #5032 - Enterprise Customer\n\nSubject: Collaboration features needed\n\nBody: Our product team, research team, and marketing team need to collaborate on insights and roadmap recommendations. Currently, one person downloads a report and shares it via email. There's no version control or real-time collaboration.\n\nSeverity: HIGH\n\nNotes: This is blocking a cross-functional product review meeting. They're evaluating Productboard as an alternative. $150K ARR account.",
+      "fake_date_offset_days": 1
+    },
+    {
+      "source_type": "transcript",
+      "segment": "enterprise",
+      "content": "Customer Interview - Enterprise Data Engineer\n\nEngineer: We need to export insights in a structured format. Your dashboard is nice, but we want to pipe the raw data into our data warehouse and Looker instance. We need an API.\n\nInterviewer: How critical?\n\nEngineer: Pretty critical. Right now our analysts are copy-pasting data into spreadsheets. It's error-prone and slow.\n\nInterviewer: Severity?\n\nEngineer: 4/5. It's a blocker for our analytics workflow.",
+      "fake_date_offset_days": 3
+    },
+    {
+      "source_type": "survey",
+      "segment": "enterprise",
+      "content": "Product Survey - Enterprise Customers (n=12)\n\nQ: What's your biggest pain point with this tool?\n\nResponses:\n- Better onboarding for enterprise multi-department deployments (9)\n- Advanced search and filtering capabilities (11)\n- Real-time collaboration on insights (10)\n- API/export for data pipeline integration (8)\n- Custom fields for our domain (6)\n\nQ: How satisfied are you overall?\nAverage: 7.2/10\n\nQ: What would make you a promoter (9-10)?\n- Solve collaboration (majority response)",
+      "fake_date_offset_days": 5
+    },
+    {
+      "source_type": "transcript",
+      "segment": "enterprise",
+      "content": "Customer Interview - Enterprise Head of Product\n\nHead: We're getting great insights from your tool, but our pricing model is confusing to customers. We're seeing a pattern: customers in our mid-market tier are confused about what features they get vs. what they have to upgrade for. This is creating support friction.\n\nInterviewer: Impact?\n\nHead: It's causing churn. We've lost 2 customers this quarter because they felt nickel-and-dimed. They thought a feature should be included in their tier but it wasn't. This is a 4/5 problem.",
+      "fake_date_offset_days": 4
+    },
+    {
+      "source_type": "ticket",
+      "segment": "smb",
+      "content": "Support Ticket #5041 - SMB Customer\n\nSubject: Onboarding too complex\n\nBody: We're a small team (5 people) and your onboarding has too many optional steps. We got lost after step 4 and didn't know if we had successfully connected our data source. A simpler getting-started flow would help.\n\nSeverity: MEDIUM\n\nNotes: New customer, still in free trial. High conversion risk.",
+      "fake_date_offset_days": 1
+    },
+    {
+      "source_type": "transcript",
+      "segment": "smb",
+      "content": "Customer Interview - SMB Product Manager\n\nPM: We're a startup and don't have a dedicated research team. I'm doing discovery in my spare time. Your tool helps, but I wish the UI was simpler. Every feature has nested menus and advanced options that we don't need. Can we have a 'simplified mode'?\n\nInterviewer: How much time do you spend?\n\nPM: 5-10 hours per week on average. If I could cut that to 3 hours, I could focus more on building.\n\nInterviewer: Severity?\n\nPM: 3/5. It would help, but I can work around it.",
+      "fake_date_offset_days": 6
+    },
+    {
+      "source_type": "survey",
+      "segment": "smb",
+      "content": "User Feedback Survey - SMB Tier (n=34)\n\nQ: What's frustrating about your experience?\n- Too many features for our team (22)\n- Search doesn't work as expected (18)\n- No easy way to share reports with leadership (15)\n- Pricing page is confusing (12)\n- Would like simpler onboarding (10)\n\nQ: Would you recommend this tool?\nNet Promoter Score: 32 (passive)\n\nQ: What would increase recommendation?\n- Simplified interface (majority)\n- Better search (strong response)",
+      "fake_date_offset_days": 8
+    },
+    {
+      "source_type": "transcript",
+      "segment": "smb",
+      "content": "Customer Interview - SMB Operations Manager\n\nOps: We're growing from 8 to 20 people. We need to be careful about tool costs. Your pricing is reasonable, but we don't understand the segments. The documentation talks about 'SMB tier' features but we're not sure if we need to upgrade.\n\nInterviewer: Impact?\n\nOps: It's a 2/5 problem but it causes friction during renewal. We spend an hour on calls with your team trying to figure out the right plan. An upgrade advisor would help.",
+      "fake_date_offset_days": 7
+    },
+    {
+      "source_type": "ticket",
+      "segment": "smb",
+      "content": "Support Ticket #5038 - SMB Customer\n\nSubject: Search is too limited\n\nBody: Searched for 'pricing' feedback and got 200 irrelevant results about price/feature explanations. Need better filtering: date range, customer name, sentiment, etc.\n\nSeverity: MEDIUM\n\nNotes: Power user who wants more control.",
+      "fake_date_offset_days": 2
+    },
+    {
+      "source_type": "transcript",
+      "segment": "free",
+      "content": "Customer Interview - Free Tier User\n\nUser: I love the concept but your interface assumes a big team. I'm a solo founder. I'm using the free tier to validate the product-market fit, but I can't onboard my advisors easily. There's no 'guest' mode, so I'd have to pay for extra seats.\n\nInterviewer: Would you upgrade?\n\nUser: Not yet. I'm pre-revenue. If I can't use the tool affordably while bootstrapping, I'll build something internal or look for alternatives.\n\nInterviewer: Severity?\n\nUser: 3/5 for me, but it's preventing growth for your tool.",
+      "fake_date_offset_days": 10
+    },
+    {
+      "source_type": "survey",
+      "segment": "free",
+      "content": "Free Tier User Survey (n=87)\n\nQ: Why did you choose the free tier over a competitor?\n- Price (52)\n- UI looked clean (34)\n- Recommended by someone (28)\n\nQ: What's missing that would make you upgrade?\n- Team collaboration (41)\n- Advanced features (28)\n- Better data export (19)\n- Mobile app (12)\n\nQ: Likelihood to upgrade in next 6 months?\nVery Likely: 12%\nSomewhat Likely: 31%\nUnlikely: 57%",
+      "fake_date_offset_days": 12
+    },
+    {
+      "source_type": "transcript",
+      "segment": "free",
+      "content": "Customer Interview - Free Tier Researcher\n\nResearcher: I'm doing academic research on product feedback patterns. Your free tier is perfect for learning. But I have a question: can I cite this tool in my paper? I'm worried about licensing. Also, the export format is CSV but I need JSON for my analysis pipeline.\n\nInterviewer: How often do you export?\n\nResearcher: Daily during analysis phase. Manual format conversion is tedious.\n\nInterviewer: Severity?\n\nResearcher: 2/5. It's an inconvenience, not a blocker.",
+      "fake_date_offset_days": 9
+    },
+    {
+      "source_type": "ticket",
+      "segment": "free",
+      "content": "Support Ticket #5045 - Free Tier User\n\nSubject: Export data format\n\nBody: Need JSON export option, not just CSV. Using data in my analysis pipeline and JSON parsing is standard for my workflow.\n\nSeverity: LOW\n\nNotes: Free tier user, unlikely to convert to paid. Low priority for support.",
+      "fake_date_offset_days": 4
+    },
+    {
+      "source_type": "transcript",
+      "segment": "enterprise",
+      "content": "Customer Interview - Enterprise Customer Success Manager\n\nCSM: We're managing 50+ customer accounts and using your tool to track their feedback. The problem: we can't segment feedback by customer account or geography. All our data is mixed together.\n\nInterviewer: What would help?\n\nCSM: Custom fields for 'customer_id' and 'region'. And filtering/reporting on those fields.\n\nInterviewer: Severity?\n\nCSM: 4/5. Right now we're maintaining a separate spreadsheet just for segmentation. It's duplicative and error-prone.",
+      "fake_date_offset_days": 11
+    },
+    {
+      "source_type": "transcript",
+      "segment": "enterprise",
+      "content": "Customer Interview - Enterprise Analytics Lead\n\nAnalytics: We're trying to connect your tool to our Tableau instance. Your API docs are sparse. It took our engineer 2 days to figure out the authentication flow. We need better documentation and SDKs (Python preferred).\n\nInterviewer: How critical?\n\nAnalytics: 3/5. It's slowing our integration, but we got it working.\n\nInterviewer: What else?\n\nAnalytics: Rate limiting is too aggressive. We're getting 429s when we try to sync data daily. We need higher limits or batch APIs.",
+      "fake_date_offset_days": 3
+    },
+    {
+      "source_type": "ticket",
+      "segment": "smb",
+      "content": "Support Ticket #5044 - SMB Customer\n\nSubject: Pricing change communication\n\nBody: Noticed the pricing page changed yesterday. We're on an annual plan - does this affect our renewal? The email communication wasn't clear about grandfathering existing customers.\n\nSeverity: MEDIUM\n\nNotes: Customer is unhappy. Potential churn risk due to poor change communication.",
+      "fake_date_offset_days": 0
+    },
+    {
+      "source_type": "survey",
+      "segment": "enterprise",
+      "content": "Enterprise Customer Satisfaction Survey (n=18)\n\nQ: Top 3 requested features:\n1. Advanced collaboration (14)\n2. Custom fields and workflows (11)\n3. Better API documentation (9)\n\nQ: Would you recommend to peers?\nDetractors (0-6): 22%\nPassives (7-8): 33%\nPromoters (9-10): 45%\n\nQ: Biggest pain point in last 30 days?\n- Onboarding complexity (6)\n- Search limitations (5)\n- Missing collaboration features (4)",
+      "fake_date_offset_days": 6
+    },
+    {
+      "source_type": "transcript",
+      "segment": "free",
+      "content": "Customer Interview - Free Tier Founder\n\nFounder: I'm bootstrapping a SaaS and using your free tier to understand my early users. It's helping, but I wish there was a 'community' edition for open-source projects. I'm open-sourcing my tool and could be an evangelist.\n\nInterviewer: What would that look like?\n\nFounder: Free tier for open-source, maybe with attribution. Could drive adoption in the dev community.\n\nInterviewer: Severity?\n\nFounder: 2/5 for me. I'll pay eventually. But for the tool ecosystem, this is a 4/5 opportunity.",
+      "fake_date_offset_days": 8
+    }
+  ]
+}
